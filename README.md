@@ -34,8 +34,3 @@ Replace these with your own experience before submitting. Technical points handl
 - Unsafe user input: text is escaped before rendering.
 - Opposite votes: one `vote` value (-1, 0, 1) per post.
 
-## Screenshots
-_Add `screenshot-light.png`, `screenshot-dark.png` and `screenshot-mobile.png` here._
-
-## Future improvements
-Persist posts and votes, choose a community when posting, nested comments.

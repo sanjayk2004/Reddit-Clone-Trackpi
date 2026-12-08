@@ -1,7 +1,9 @@
-# Threadly: Reddit-inspired homepage with dark mode
+# Reddit-Clone with dark mode
 
 ## Overview and objective
-TrackPi Internship Technical Round assignment: recreate a social homepage with a persistent light/dark theme. This is a frontend demo using fictional sample data, not a production Reddit application.
+ This is a frontend demo using fictional sample data, not a production Reddit application with a social homepage with a persistent light/dark theme.
+
+Project Demo : https://reddit2026.netlify.app
 
 ## Features
 Six posts, voting, comments, sharing, search, create post, save/hide, community filters, join buttons, menus, toasts, responsive layout and persistent theme.
